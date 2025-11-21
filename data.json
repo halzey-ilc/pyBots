@@ -1,0 +1,20 @@
+{
+  "users": {
+    "722091148": {
+      "name": "第月",
+      "coins": 9,
+      "items": {
+        "potion": 1,
+        "big_potion": 1,
+        "sword": 2
+      },
+      "xp": 70,
+      "level": 1,
+      "max_hp": 30,
+      "hp": 21,
+      "wins": 1,
+      "losses": 0
+    }
+  },
+  "broadcast_waiting": {}
+}
